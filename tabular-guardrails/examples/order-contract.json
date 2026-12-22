@@ -1,0 +1,13 @@
+{
+  "allow_extra_columns": false,
+  "columns": {
+    "site": {"type": "string", "pattern": "[A-Z]{3}"},
+    "order_id": {"type": "string"},
+    "line_id": {"type": "integer", "min": 1},
+    "order_date": {"type": "date"},
+    "status": {"type": "string", "allowed": ["OPEN", "SHIPPED", "CANCELLED"]},
+    "quantity": {"type": "integer", "min": 1},
+    "unit_price": {"type": "decimal", "min": 0}
+  },
+  "unique_keys": [["site", "order_id", "line_id"]]
+}

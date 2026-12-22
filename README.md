@@ -1,5 +1,10 @@
 # Data Quality Checker
 
+## New: Tabular Guardrails
+
+A companion, dependency-free CSV data-contract validator is available in [tabular-guardrails/](tabular-guardrails/README.md). It adds reusable JSON rules, composite-key validation, command-line exit codes, and reports that omit raw cell values. The new package is MIT-licensed and includes tests and synthetic examples. The original Excel-reporting project below remains unchanged.
+
+
 A lightweight Python tool that scans a dataset for common data quality
 issues and generates a clear, auditable report — without relying on any
 external validation library.

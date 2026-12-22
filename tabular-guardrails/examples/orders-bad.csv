@@ -1,0 +1,5 @@
+site,order_id,line_id,order_date,status,quantity,unit_price
+NAG,ORD001,1,2026-10-01,OPEN,2,850.50
+NAG,ORD001,1,2026-10-01,SHIPPED,1,400
+MUM,ORD003,1,2026-02-30,PENDING,-1,NaN
+NAG,,3,2026-10-02,SHIPPED,2,200
